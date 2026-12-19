@@ -11,9 +11,9 @@
 
 ### 🚀 About me
 
-I'm a full-stack software engineer based in Tangier, Morocco, with 3+ years of building and running production systems in **C#/.NET**, **Node.js** and **React**. I like owning a feature end to end: the data model, the API, and the interface on top of it.
+I'm a full-stack software engineer based in Tangier, Morocco, with 3+ years of building and running production systems in **C#/.NET**, **VB.NET**, **Node.js** and **React**. I like owning a feature end to end: the data model, the API, and the interface on top of it.
 
-Most of my work has been on real-time communication software, background processing and queueing, and migrating legacy applications to a modern architecture, on SQL Server and PostgreSQL.
+Most of my work has been on real-time communication software, background processing and queueing, and maintaining and migrating legacy applications (including VB.NET) to a modern architecture, on SQL Server and PostgreSQL.
 
 💼 **Available for freelance and contract work.** If you need a .NET backend, an API, or a legacy system brought up to date, [send me an email](mailto:contact@abderrahmaneelmassaoudi.com).
 
