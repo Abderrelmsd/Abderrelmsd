@@ -24,12 +24,13 @@ I maintain a growing set of open-source .NET packages that cover the building bl
 A few examples:
 
 - [**Cipher**](https://github.com/Abderrelmsd/Cipher): encryption, hashing and JWT signing with key rotation built in.
-- [**Passport**](https://github.com/Abderrelmsd/Passport): sign-in, MFA, tenants and roles in one embedded package.
+- [**Passport**](https://github.com/Abderrelmsd/Passport): sign-in, MFA, tenants, roles and an OAuth 2.0 / OpenID Connect server in one embedded package.
 - [**Warden**](https://github.com/Abderrelmsd/Warden): signed webhook delivery with retries and protection against server-side request forgery.
 - [**Verdict**](https://github.com/Abderrelmsd/Verdict): business rules stored as data, versioned and approved before they go live.
 - [**Cortex**](https://github.com/Abderrelmsd/Cortex): one interface to Claude, OpenAI, Gemini and Ollama, with tool use.
 - [**Keel**](https://github.com/Abderrelmsd/Keel): AWS infrastructure written in C# on Pulumi.
-- [**Kiln**](https://github.com/Abderrelmsd/Kiln): PDF, Excel and e-invoice rendering from templates.
+- [**Kiln**](https://github.com/Abderrelmsd/Kiln): PDF, Excel, e-invoice and XBRL rendering from templates.
+- [**Settle**](https://github.com/Abderrelmsd/Settle): split payments, payouts and a double-entry ledger, with card payments through Stripe.
 - [**Metronome**](https://github.com/Abderrelmsd/Metronome): cron scheduling on Postgres locks, with no external scheduler.
 
 <p align="center">
