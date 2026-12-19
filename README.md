@@ -19,7 +19,18 @@ Most of my work has been on real-time communication software, background process
 
 ### 📦 Open source
 
-I maintain a growing set of open-source .NET packages that cover the building blocks of a SaaS backend: security, data, messaging, integrations, search and more. There's a package for most kinds of task.
+I maintain a growing set of open-source .NET packages that cover the building blocks of a SaaS backend: security, data, messaging, integrations, search and more.
+
+A few examples:
+
+- [**Cipher**](https://github.com/Abderrelmsd/Cipher): encryption, hashing and JWT signing with key rotation built in.
+- [**Passport**](https://github.com/Abderrelmsd/Passport): sign-in, MFA, tenants and roles in one embedded package.
+- [**Warden**](https://github.com/Abderrelmsd/Warden): signed webhook delivery with retries and protection against server-side request forgery.
+- [**Verdict**](https://github.com/Abderrelmsd/Verdict): business rules stored as data, versioned and approved before they go live.
+- [**Cortex**](https://github.com/Abderrelmsd/Cortex): one interface to Claude, OpenAI, Gemini and Ollama, with tool use.
+- [**Keel**](https://github.com/Abderrelmsd/Keel): AWS infrastructure written in C# on Pulumi.
+- [**Kiln**](https://github.com/Abderrelmsd/Kiln): PDF, Excel and e-invoice rendering from templates.
+- [**Metronome**](https://github.com/Abderrelmsd/Metronome): cron scheduling on Postgres locks, with no external scheduler.
 
 <p align="center">
   <a href="https://github.com/Abderrelmsd?tab=repositories"><img src="https://img.shields.io/badge/Browse%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
